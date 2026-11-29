@@ -37,7 +37,8 @@ Fake reviews mislead buyers and distort ratings. Text alone misses coordinated s
 - **Biggest gain**: PR-AUC rises from about 0.43-0.49 (single feature sets) to about 0.66 (combined), so text and behaviour signals complement each other
 - **Trade-off**: combined LogReg favours recall (0.739), combined Random Forest favours precision (0.652)
 - **Caveat**: scores are on synthetic data and overstate real-world performance
-
+![PR curves](reports/figures/pr_curves.png)
+![Feature importance](reports/figures/feature_importance.png)
 
 ## Challenges
 - **Class imbalance**: handled with class weights, stratified-by-group splits, and PR-AUC alongside F1
